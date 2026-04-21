@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leroy Kokou | AI Builder</title>
+    <meta
+      name="description"
+      content="Portfolio website for Leroy Kokou, building AI products and digital experiences."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">Leroy Kokou</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="topbar__nav" id="site-menu" aria-label="Primary navigation">
+          <a href="#projects">Projects</a>
+          <a href="#services">Focus</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="home">
+        <section class="hero">
+          <div class="hero__copy">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Building things with AI.</h1>
+            <p class="hero__lede">
+              I design and ship AI-powered products, prototypes, and workflows with a
+              bias toward clarity, speed, and clean execution.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#projects">See projects</a>
+              <a class="button button--ghost" href="#contact">Get in touch</a>
+            </div>
+            <ul class="hero__meta" aria-label="Quick facts">
+              <li>AI product thinking</li>
+              <li>Rapid prototyping</li>
+              <li>Clean frontend execution</li>
+            </ul>
+          </div>
+          <aside class="hero__panel">
+            <div class="stat-card">
+              <span class="stat-card__label">Current focus</span>
+              <strong>AI tools, interfaces, and product experiments</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__label">Design principle</span>
+              <strong>Minimal surfaces. Strong functionality. Fast iteration.</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__label">Online</span>
+              <div class="socials">
+                <a href="https://twitter.com/leroykokou" target="_blank" rel="noreferrer">
+                  Twitter
+                </a>
+                <a href="https://github.com/LEROYCICE" target="_blank" rel="noreferrer">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section" id="projects">
+          <div class="section__heading">
+            <p class="eyebrow">Featured Projects</p>
+            <h2>Work that feels closer to a portfolio than a placeholder.</h2>
+            <p>
+              Each project includes context, stack, and intent. Replace the content with
+              your exact shipped work when you want a fully factual version.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-card__top">
+                <span class="project-card__tag">AI Workflow</span>
+                <h3>PromptOps Dashboard</h3>
+              </div>
+              <p>
+                A workspace for testing prompts, comparing model outputs, and tracking
+                prompt changes across releases.
+              </p>
+              <ul class="project-card__stack" aria-label="Tech stack">
+                <li>OpenAI APIs</li>
+                <li>JavaScript</li>
+                <li>Product analytics</li>
+              </ul>
+              <button class="project-card__button" data-modal-open="modal-promptops">
+                View project
+              </button>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__top">
+                <span class="project-card__tag">AI Interface</span>
+                <h3>Creator Copilot</h3>
+              </div>
+              <p>
+                A content assistant that turns rough ideas into social copy, hooks, and
+                reusable campaign assets.
+              </p>
+              <ul class="project-card__stack" aria-label="Tech stack">
+                <li>Prompt engineering</li>
+                <li>UX writing</li>
+                <li>Frontend systems</li>
+              </ul>
+              <button class="project-card__button" data-modal-open="modal-copilot">
+                View project
+              </button>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__top">
+                <span class="project-card__tag">Automation</span>
+                <h3>Lead Qualifier Bot</h3>
+              </div>
+              <p>
+                An AI-first intake flow that scores prospects, summarizes intent, and
+                routes high-value conversations faster.
+              </p>
+              <ul class="project-card__stack" aria-label="Tech stack">
+                <li>Automation</li>
+                <li>Structured outputs</li>
+                <li>Conversion flows</li>
+              </ul>
+              <button class="project-card__button" data-modal-open="modal-leads">
+                View project
+              </button>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section--split" id="services">
+          <div class="section__heading">
+            <p class="eyebrow">What I Bring</p>
+            <h2>Useful skills around AI products, not just a profile headline.</h2>
+          </div>
+          <div class="capabilities">
+            <article class="capability">
+              <h3>Product Framing</h3>
+              <p>
+                Turning fuzzy ideas into features, flows, and scoped experiments that are
+                realistic to build.
+              </p>
+            </article>
+            <article class="capability">
+              <h3>AI Experience Design</h3>
+              <p>
+                Designing interfaces where model output feels actionable, guided, and
+                aligned with the user journey.
+              </p>
+            </article>
+            <article class="capability">
+              <h3>Rapid Shipping</h3>
+              <p>
+                Moving from concept to usable prototype quickly, then tightening the
+                visuals and interactions after the core loop works.
+              </p>
+            </article>
+            <article class="capability">
+              <h3>Clean Frontend</h3>
+              <p>
+                Building responsive, polished surfaces that present technical work with
+                more confidence.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section--split">
+          <div class="section__heading">
+            <p class="eyebrow">Approach</p>
+            <h2>Simple, direct, and execution-focused.</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline__item">
+              <span>01</span>
+              <div>
+                <h3>Find the real use case</h3>
+                <p>
+                  The work starts by identifying where AI actually removes friction instead
+                  of being added for show.
+                </p>
+              </div>
+            </article>
+            <article class="timeline__item">
+              <span>02</span>
+              <div>
+                <h3>Prototype the core loop</h3>
+                <p>
+                  I prioritize a working interaction early so the value is visible before
+                  the product gets overdesigned.
+                </p>
+              </div>
+            </article>
+            <article class="timeline__item">
+              <span>03</span>
+              <div>
+                <h3>Refine the surface</h3>
+                <p>
+                  Once the behavior works, I focus on polish, hierarchy, readability, and
+                  trust.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section contact" id="contact">
+          <div class="section__heading">
+            <p class="eyebrow">Contact</p>
+            <h2>Looking to collaborate on an AI product or experiment.</h2>
+            <p>
+              The fastest way to reach me is through Twitter or GitHub. If you want, this
+              section can be replaced with email, a calendar link, or a contact form.
+            </p>
+          </div>
+          <div class="contact__actions">
+            <a
+              class="button button--primary"
+              href="https://twitter.com/leroykokou"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Message on Twitter
+            </a>
+            <a
+              class="button button--ghost"
+              href="https://github.com/LEROYCICE"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View GitHub
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal" id="modal-promptops" aria-hidden="true">
+      <div class="modal__backdrop" data-modal-close></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-promptops-title"
+      >
+        <button class="modal__close" type="button" aria-label="Close modal" data-modal-close>
+          ×
+        </button>
+        <p class="eyebrow">Project Detail</p>
+        <h3 id="modal-promptops-title">PromptOps Dashboard</h3>
+        <p>
+          Built to make prompt iteration measurable. The concept centers on testing
+          multiple prompt versions, reviewing side-by-side outputs, and keeping a record
+          of what changed before shipping.
+        </p>
+        <ul class="modal__list">
+          <li>Problem: prompt changes are usually scattered across notes and code.</li>
+          <li>Solution: centralize prompt variants, outputs, and release decisions.</li>
+          <li>Stack: OpenAI APIs, frontend dashboard patterns, analytics thinking.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-copilot" aria-hidden="true">
+      <div class="modal__backdrop" data-modal-close></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-copilot-title"
+      >
+        <button class="modal__close" type="button" aria-label="Close modal" data-modal-close>
+          ×
+        </button>
+        <p class="eyebrow">Project Detail</p>
+        <h3 id="modal-copilot-title">Creator Copilot</h3>
+        <p>
+          A lightweight assistant for creators who need to move from idea to publishable
+          content faster. The product focuses on useful output structure instead of
+          generic text generation.
+        </p>
+        <ul class="modal__list">
+          <li>Problem: rough ideas take too long to turn into production-ready assets.</li>
+          <li>Solution: convert a brief into hooks, captions, and campaign variants.</li>
+          <li>Value: speeds up ideation while keeping the creator in control.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-leads" aria-hidden="true">
+      <div class="modal__backdrop" data-modal-close></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-leads-title"
+      >
+        <button class="modal__close" type="button" aria-label="Close modal" data-modal-close>
+          ×
+        </button>
+        <p class="eyebrow">Project Detail</p>
+        <h3 id="modal-leads-title">Lead Qualifier Bot</h3>
+        <p>
+          Designed around one practical goal: reduce manual back-and-forth at the top of
+          the funnel. The bot captures context, summarizes intent, and helps prioritize
+          follow-up.
+        </p>
+        <ul class="modal__list">
+          <li>Problem: early sales conversations often waste time on poor-fit leads.</li>
+          <li>Solution: gather structured context and route stronger leads faster.</li>
+          <li>Outcome: clearer intake, faster response, cleaner handoff.</li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
